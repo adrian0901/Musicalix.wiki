@@ -1,4 +1,4 @@
 Welcome to the Musicalix wiki!
 
 # Roadmap
-v1.0 - skin support, general polish, about screen
+v1.1 - id3 tag editor, skin editor?
